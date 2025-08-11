@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background: var(--bg-header);
+  color: var(--text-header);
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  padding: 1rem;
+}
+
+.day-cell {
+  border: 1px solid #ccc;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.event {
+  background: #ffce54;
+  padding: 2px 5px;
+  margin-top: 5px;
+  font-size: 0.8rem;
+}
+
+.list-view {
+  padding: 1rem;
+}
+
+.list-day {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 1rem;
+  border-radius: 5px;
+}
+
+.close-btn {
+  margin-left: 10px;
+}

@@ -1,0 +1,16 @@
+:root {
+  --bg-header: #f0f0f0;
+  --text-header: #000;
+  --bg-body: #fff;
+}
+
+.app.dark {
+  --bg-header: #333;
+  --text-header: #fff;
+  --bg-body: #111;
+}
+
+.app {
+  background: var(--bg-body);
+  min-height: 100vh;
+}
